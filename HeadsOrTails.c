@@ -6,6 +6,10 @@ int main(){
     int num;
     int count0=0,count1=0;
     int i;
+    printf("Who are you?\n");
+    printf("> John\n");
+    printf("Hello, John\n");
+    
     srand((unsigned int)time(NULL));
     printf("Tossing a coin...\n");
 
