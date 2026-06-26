@@ -6,8 +6,11 @@ int main(){
     int num;
     int count0=0,count1=0;
     int i;
+    char name[20];
+    printf("your name:");
+    scanf("%s",name);
     printf("Who are you?\n");
-    printf("> John\n");
+    printf("> %s\n",name);
     printf("Hello, John\n");
     
     srand((unsigned int)time(NULL));
