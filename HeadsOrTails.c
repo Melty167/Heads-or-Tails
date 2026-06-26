@@ -9,6 +9,13 @@ int main(){
     char name[20];
     printf("your name:");
     scanf("%s",name);
+<<<<<<< HEAD
+=======
+    printf("Who are you?\n");
+    printf("> %s\n",name);
+    printf("Hello, name\n");
+    
+>>>>>>> user_name
     srand((unsigned int)time(NULL));
     printf("Tossing a coin...\n");
 
