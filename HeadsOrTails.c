@@ -11,7 +11,7 @@ int main(){
     scanf("%s",name);
     printf("Who are you?\n");
     printf("> %s\n",name);
-    printf("Hello, John\n");
+    printf("Hello, name\n");
     
     srand((unsigned int)time(NULL));
     printf("Tossing a coin...\n");
