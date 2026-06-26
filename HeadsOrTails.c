@@ -6,6 +6,9 @@ int main(){
     int num;
     int count0=0,count1=0;
     int i;
+    char name[20];
+    printf("your name:");
+    scanf("%s",name);
     srand((unsigned int)time(NULL));
     printf("Tossing a coin...\n");
 
@@ -23,6 +26,8 @@ int main(){
     }
 
     printf("Heads: %d, Tails: %d\n",count0,count1);
+    if(count0>count1) printf("%s won!\n",name);
+    else printf("%s lost\n",name);
     return 0;
     
 
